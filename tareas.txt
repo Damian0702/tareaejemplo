@@ -1,2 +1,3 @@
 Tarea 1: Inicializar repositorio
 Tarea 2: Configurar credenciales
+Tarea A: Prueba de nueva funcion

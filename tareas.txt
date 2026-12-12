@@ -1,2 +1,1 @@
-esto es un texto de prueba
-tarea 1: instalar JDK 21 y Netbeans
+Tarea 1: Inicializar repositorio
